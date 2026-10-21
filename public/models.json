@@ -1,0 +1,6 @@
+{
+  "cars": [
+    { "id": "blue",   "name": "السيارة الزرقاء", "file": "models/blue_car.glb", "length": 4.4, "rotY": 0 },
+    { "id": "fennec", "name": "فنك",            "file": "models/fennec.glb",   "length": 4.4, "rotY": 1.5708 }
+  ]
+}
